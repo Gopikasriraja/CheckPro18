@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "816054027775",
+    "project_id": "checkpro-7fe4c",
+    "storage_bucket": "checkpro-7fe4c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816054027775:android:91b310a81e86a828ec13ca",
+        "android_client_info": {
+          "package_name": "com.checkpro.checkpro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "816054027775-lohq3d6nfk5av4nt6ij9tfb28aesf3t8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMMvj-frDfnASkqAktEndxZEZWsNOR-k8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "816054027775-lohq3d6nfk5av4nt6ij9tfb28aesf3t8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
